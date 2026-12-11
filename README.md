@@ -18,7 +18,7 @@ curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-macos-releases/ma
 Requirements: Apple silicon Mac (M1 or later), macOS 12 or later.
 
 ## Updates
-From v1.2.0 on, the app checks this repository for new versions. It shows a notice when one is available, and **About** lists what's new. **Update now** downloads the new version, verifies it, and restarts the app. Versions before 1.2.0 must be updated once with the Terminal command or the manual steps above.
+The app checks this repository for new versions, shows a notice when one is available, and **About** lists what's new. **Update now** downloads the new version, verifies it and restarts the app. You can also rerun the Terminal command above at any time.
 
 ---
 Personal project. Not affiliated with or endorsed by MetaTFT or Riot Games.
