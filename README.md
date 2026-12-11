@@ -7,8 +7,7 @@ This repository only hosts the release builds and release notes. The source code
 ## Install
 1. Open the [latest release](https://github.com/anbui0211/metatft-macos-releases/releases/latest) and download `MetaTFT-vX.Y.Z-macos-arm64.dmg`.
 2. Open the DMG and drag `MetaTFT.app` into **Applications**.
-3. First launch: macOS warns that it can't verify the app, because it is ad-hoc signed and not notarized. Click **Done**, then open **System Settings → Privacy & Security**, scroll to **Security**, click **Open Anyway** next to "MetaTFT was blocked", and confirm. You only do this once.
-   Prefer Terminal? `xattr -dr com.apple.quarantine /Applications/MetaTFT.app` does the same (works on any macOS version).
+3. First launch: the app is not notarized, so allow it once in **System Settings → Privacy & Security → Open Anyway**.
 
 Requirements: Apple silicon Mac (M1 or later), macOS 12 or later.
 
