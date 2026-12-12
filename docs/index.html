@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MetaTFT for macOS: the TFT meta in a native Mac app</title>
+  <meta name="description" content="Free, unofficial macOS app for the Teamfight Tactics meta: comp tier list, units, items, traits, augments, trends and an always-on-top Mini mode for your games.">
+  <meta name="theme-color" content="#1d1e20">
+  <link rel="canonical" href="https://anbui0211.github.io/metatft-app-macos/">
+  <link rel="alternate" hreflang="en" href="https://anbui0211.github.io/metatft-app-macos/">
+  <link rel="alternate" hreflang="vi" href="https://anbui0211.github.io/metatft-app-macos/?lang=vi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MetaTFT for macOS">
+  <meta property="og:description" content="The TFT meta in a native Mac app, with an always-on-top Mini mode for your games. Free.">
+  <meta property="og:url" content="https://anbui0211.github.io/metatft-app-macos/">
+  <meta property="og:image" content="https://anbui0211.github.io/metatft-app-macos/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/app-icon-256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><img src="assets/app-icon-256.png" alt="" width="28" height="28"><span>MetaTFT</span><span class="brand-sub">for macOS</span></a>
+      <nav class="nav-links">
+        <a href="#features" data-i18n="nav.features">Features</a>
+        <a href="#install" data-i18n="nav.install">Install</a>
+        <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      </nav>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <p class="eyebrow" data-i18n="hero.eyebrow">Unofficial · Free · Apple silicon</p>
+      <h1 data-i18n="hero.title">The TFT meta,<br>native on your Mac.</h1>
+      <p class="lead" data-i18n="hero.lead">Comps, units, items, traits and augments from MetaTFT data in a fast desktop app, plus a small always-on-top window to keep your comp in view while you play.</p>
+      <div class="cta">
+        <a class="btn btn-primary" id="download" href="https://github.com/anbui0211/metatft-app-macos/releases/latest">
+          <span data-i18n="hero.download">Download for Mac</span>
+          <span class="btn-meta" id="download-meta"></span>
+        </a>
+        <a class="btn btn-ghost" href="#install" data-i18n="hero.terminal">Install with Terminal</a>
+      </div>
+      <p class="req" data-i18n="hero.req">Requires an Apple silicon Mac (M1 or later) and macOS 12 or newer.</p>
+      <figure class="shot">
+        <img id="hero-shot" src="assets/screenshot-comps-en.webp" width="1800" height="1125" alt="MetaTFT for macOS showing the comp tier list">
+      </figure>
+    </section>
+
+    <section id="features" class="wrap section">
+      <h2 data-i18n="features.title">Everything you check between rounds</h2>
+      <div class="grid">
+        <article class="card"><h3 data-i18n="f1.t">Comp tier list</h3><p data-i18n="f1.d">Rank comps by average place, top 4, win rate or pick rate. Filter by queue, patch, days and rank. Open a comp for early and late boards, positioning, levelling and carousel priorities.</p></article>
+        <article class="card"><h3 data-i18n="f2.t">Mini mode</h3><p data-i18n="f2.d">Press <kbd>⌘M</kbd> for a small always-on-top window. Pin a comp and it becomes a game notebook with early, mid and late tabs and a component counter that shows what you can craft right now.</p></article>
+        <article class="card"><h3 data-i18n="f3.t">Units, items, traits, augments</h3><p data-i18n="f3.d">Tier tables and detail pages with best items, builds, positioning and trends, plus tooltips everywhere.</p></article>
+        <article class="card"><h3 data-i18n="f4.t">Trends</h3><p data-i18n="f4.d">Daily placement charts to see what is rising or falling in the current patch.</p></article>
+        <article class="card"><h3 data-i18n="f5.t">Works offline</h3><p data-i18n="f5.d">Data is cached on your Mac, so the app opens instantly and still works with the last data it loaded.</p></article>
+        <article class="card"><h3 data-i18n="f6.t">Updates itself</h3><p data-i18n="f6.d">The app tells you when a new version is out, shows what changed and installs it in one click. English and Vietnamese built in.</p></article>
+      </div>
+    </section>
+
+    <section id="install" class="wrap section">
+      <h2 data-i18n="install.title">Install</h2>
+      <div class="install">
+        <div class="card">
+          <p class="tag" data-i18n="install.rec">Recommended</p>
+          <h3 data-i18n="install.t1">Terminal, one command</h3>
+          <p data-i18n="install.d1">Paste into Terminal. It installs the latest version into Applications and opens it, with no security prompt. Run it again any time to update.</p>
+          <div class="code"><code id="curl-cmd">curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-app-macos/master/install.sh | bash</code><button type="button" class="copy" id="copy" data-i18n="install.copy">Copy</button></div>
+        </div>
+        <div class="card">
+          <h3 data-i18n="install.t2">Download the DMG</h3>
+          <ol class="steps">
+            <li data-i18n="install.s1"><a href="https://github.com/anbui0211/metatft-app-macos/releases/latest" class="dl-link">Download the DMG</a> and open it.</li>
+            <li data-i18n="install.s2">Drag <strong>MetaTFT</strong> into <strong>Applications</strong>.</li>
+            <li data-i18n="install.s3">First launch only: if macOS blocks the app, go to <strong>System Settings → Privacy &amp; Security</strong> and click <strong>Open Anyway</strong>. The app is not notarized by Apple yet.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap section">
+      <h2 data-i18n="faq.title">Questions</h2>
+      <details><summary data-i18n="q1.q">Is this the official MetaTFT app?</summary><p data-i18n="q1.a">No. It is an independent personal project that reads MetaTFT's public data. It is not affiliated with MetaTFT or Riot Games.</p></details>
+      <details><summary data-i18n="q2.q">Is it free?</summary><p data-i18n="q2.a">Yes. No account, no ads, no tracking.</p></details>
+      <details><summary data-i18n="q3.q">Does it work on Intel Macs or Windows?</summary><p data-i18n="q3.a">Not for now. It is built for Apple silicon Macs (M1 or later) running macOS 12 or newer.</p></details>
+      <details><summary data-i18n="q4.q">Why does macOS warn me the first time?</summary><p data-i18n="q4.a">The app is signed but not yet notarized by Apple, so macOS asks you to allow it once. Installing with the Terminal command avoids the prompt.</p></details>
+      <details><summary data-i18n="q5.q">How do I update?</summary><p data-i18n="q5.a">The app checks for new versions on its own. You can also open <strong>About</strong> in the sidebar and click <strong>Check for updates</strong>, or rerun the Terminal command.</p></details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p><a href="https://github.com/anbui0211/metatft-app-macos/releases" data-i18n="foot.releases">Release notes</a> · <a href="https://github.com/anbui0211/metatft-app-macos">GitHub</a></p>
+      <p class="legal" data-i18n="foot.legal">MetaTFT for macOS is an unofficial personal project and is not affiliated with MetaTFT. It isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/vietnamese-translations.js"></script>
+  <script src="scripts/site-language-and-download.js"></script>
+</body>
+</html>

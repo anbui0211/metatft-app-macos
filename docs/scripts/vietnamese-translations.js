@@ -1,0 +1,58 @@
+// Vietnamese strings for the landing page. English lives in index.html itself (the default,
+// and what search engines index); keys match the data-i18n attributes there.
+// Values are trusted static markup and may contain inline tags.
+window.VI_TRANSLATIONS = {
+  'meta.title': 'MetaTFT cho macOS: meta ĐTCL ngay trên máy Mac',
+  'nav.features': 'Tính năng',
+  'nav.install': 'Cài đặt',
+  'nav.faq': 'Hỏi đáp',
+
+  'hero.eyebrow': 'Không chính thức · Miễn phí · Apple silicon',
+  'hero.title': 'Meta ĐTCL,<br>ngay trên máy Mac.',
+  'hero.lead': 'Đội hình, tướng, trang bị, tộc hệ và lõi từ dữ liệu MetaTFT trong một app desktop nhanh gọn, kèm một cửa sổ nhỏ luôn nổi trên cùng để xem đội hình khi đang chơi.',
+  'hero.download': 'Tải cho Mac',
+  'hero.terminal': 'Cài bằng Terminal',
+  'hero.req': 'Cần máy Mac Apple silicon (M1 trở lên) và macOS 12 trở lên.',
+
+  'features.title': 'Mọi thứ bạn cần xem giữa các vòng đấu',
+  'f1.t': 'Bảng xếp hạng đội hình',
+  'f1.d': 'Xếp đội hình theo hạng trung bình, top 4, tỉ lệ thắng hoặc tỉ lệ chọn. Lọc theo chế độ, phiên bản, số ngày và rank. Mở một đội hình để xem board đầu và cuối game, cách xếp tướng, lên cấp và ưu tiên ở vòng đi chợ.',
+  'f2.t': 'Mini mode',
+  'f2.d': 'Bấm <kbd>⌘M</kbd> để mở cửa sổ nhỏ luôn nổi trên cùng. Ghim một đội hình để biến nó thành sổ tay trong trận: tab đầu, giữa, cuối game và bộ đếm mảnh ghép cho biết bạn ghép được món nào ngay lúc này.',
+  'f3.t': 'Tướng, trang bị, tộc hệ, lõi',
+  'f3.d': 'Bảng xếp hạng và trang chi tiết với trang bị tốt nhất, build, vị trí và xu hướng, cùng tooltip ở mọi nơi.',
+  'f4.t': 'Xu hướng',
+  'f4.d': 'Biểu đồ thứ hạng theo ngày để thấy cái gì đang lên, cái gì đang xuống trong phiên bản hiện tại.',
+  'f5.t': 'Chạy cả khi offline',
+  'f5.d': 'Dữ liệu được lưu trên máy nên app mở ngay lập tức và vẫn dùng được với dữ liệu tải gần nhất.',
+  'f6.t': 'Tự cập nhật',
+  'f6.d': 'App báo khi có bản mới, cho xem có gì thay đổi và cài chỉ với một cú bấm. Có sẵn tiếng Anh và tiếng Việt.',
+
+  'install.title': 'Cài đặt',
+  'install.rec': 'Khuyên dùng',
+  'install.t1': 'Terminal, một lệnh',
+  'install.d1': 'Dán vào Terminal. Lệnh sẽ cài bản mới nhất vào Applications rồi mở app, không có cảnh báo bảo mật. Chạy lại bất cứ lúc nào để cập nhật.',
+  'install.copy': 'Sao chép',
+  'install.copied': 'Đã chép',
+  'install.t2': 'Tải file DMG',
+  'install.s1': '<a href="https://github.com/anbui0211/metatft-app-macos/releases/latest" class="dl-link">Tải file DMG</a> rồi mở nó.',
+  'install.s2': 'Kéo <strong>MetaTFT</strong> vào <strong>Applications</strong>.',
+  'install.s3': 'Chỉ lần mở đầu tiên: nếu macOS chặn app, vào <strong>System Settings → Privacy &amp; Security</strong> và bấm <strong>Open Anyway</strong>. App chưa được Apple notarize.',
+
+  'faq.title': 'Hỏi đáp',
+  'q1.q': 'Đây có phải app chính thức của MetaTFT không?',
+  'q1.a': 'Không. Đây là dự án cá nhân độc lập, đọc dữ liệu công khai của MetaTFT. Không liên kết với MetaTFT hay Riot Games.',
+  'q2.q': 'App có miễn phí không?',
+  'q2.a': 'Có. Không cần tài khoản, không quảng cáo, không theo dõi.',
+  'q3.q': 'App có chạy trên Mac Intel hoặc Windows không?',
+  'q3.a': 'Hiện chưa. App dành cho Mac Apple silicon (M1 trở lên) chạy macOS 12 trở lên.',
+  'q4.q': 'Vì sao lần đầu macOS lại cảnh báo?',
+  'q4.a': 'App đã được ký nhưng chưa được Apple notarize, nên macOS hỏi bạn cho phép một lần. Cài bằng lệnh Terminal thì không bị hỏi.',
+  'q5.q': 'Cập nhật app thế nào?',
+  'q5.a': 'App tự kiểm tra bản mới. Bạn cũng có thể mở <strong>Giới thiệu</strong> ở thanh bên và bấm <strong>Kiểm tra bản cập nhật</strong>, hoặc chạy lại lệnh Terminal.',
+
+  'foot.releases': 'Ghi chú phát hành',
+  'foot.legal': 'MetaTFT cho macOS là dự án cá nhân không chính thức và không liên kết với MetaTFT. Dự án không được Riot Games xác nhận và không phản ánh quan điểm của Riot Games hay bất kỳ ai tham gia chính thức vào việc sản xuất hoặc quản lý các sản phẩm của Riot Games. Riot Games và mọi tài sản liên quan là nhãn hiệu hoặc nhãn hiệu đã đăng ký của Riot Games, Inc.',
+
+  'shot.alt': 'MetaTFT cho macOS hiển thị bảng xếp hạng đội hình',
+};
