@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # MetaTFT for macOS: install or update to the latest release.
-#   curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-macos-app/master/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-app-macos/master/install.sh | bash
 # Source of truth: scripts/install.sh in the source repo (scripts/release.sh syncs it to the
 # public releases repo). Everything runs inside main(), so a truncated download runs nothing.
 set -euo pipefail
 
-REPO="anbui0211/metatft-macos-app"
+REPO="anbui0211/metatft-app-macos"
 APP="MetaTFT.app"
 
 say() { printf '==> %s\n' "$*"; }

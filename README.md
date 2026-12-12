@@ -7,11 +7,11 @@ This repository only hosts the release builds and release notes. The source code
 ## Install
 **Terminal** (installs or updates, no security prompt):
 ```
-curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-macos-app/master/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/anbui0211/metatft-app-macos/master/install.sh | bash
 ```
 
 **Manual:**
-1. Open the [latest release](https://github.com/anbui0211/metatft-macos-app/releases/latest) and download `MetaTFT-vX.Y.Z-macos-arm64.dmg`.
+1. Open the [latest release](https://github.com/anbui0211/metatft-app-macos/releases/latest) and download `MetaTFT-vX.Y.Z-macos-arm64.dmg`.
 2. Open the DMG and drag `MetaTFT.app` into **Applications**.
 3. First launch: the app is not notarized, so allow it once in **System Settings → Privacy & Security → Open Anyway**.
 
